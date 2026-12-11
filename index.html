@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,600;1,600&family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <img src="assets/iso_rojo.png" alt="logo complex" />
+        <ul class="nav-bar">
+          <li><a href="#section-inicio">Inicio</a></li>
+          <li><a href="#section-tarjetas">Profesores</a></li>
+          <li><a href="#section-galeria">Galeria</a></li>
+          <li><a href="#section-contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="inicio" id="section-inicio">
+        <h1>Gimnasio Complex</h1>
+        <img src="assets/img1.jpg" alt="gimnasio" />
+        <button>Inscribite ahora!</button>
+      </section>
+      <section class="tarjetas" id="section-tarjetas">
+        <article>
+          <h3>Profesor Francisco</h3>
+          <p>
+            Soy profesor de Educación Física y ofrezco entrenamientos
+            personalizados adaptados a los objetivos y necesidades de cada
+            persona. Mi propósito es ayudarte a mejorar tu condición física,
+            desarrollar fuerza y resistencia, y alcanzar tu mejor versión
+            mediante un acompañamiento profesional y constante.
+          </p>
+          <button>Ver horarios</button>
+        </article>
+        <article>
+          <h3>Profesor Federico</h3>
+          <p>
+            Soy profesor de Educación Física y me especializo en brindar planes
+            de entrenamiento personalizados, teniendo en cuenta el nivel físico
+            y los objetivos de cada alumno. Busco promover hábitos saludables,
+            mejorar el rendimiento y acompañar cada progreso a través de una
+            planificación individualizada.
+          </p>
+          <button>Ver horarios</button>
+        </article>
+      </section>
+      <section class="galeria" id="section-galeria">
+        <div class="imagenes">
+          <img src="assets/img2.jpg" alt="imagen gimansio" />
+          <img src="assets/img3.jpg" alt="imagen gimansio" />
+          <img src="assets/img4.jpg" alt="imagen gimansio" />
+          <img src="assets/img5.jpg" alt="imagen gimansio" />
+          <img src="assets/img6.jpg" alt="imagen gimansio" />
+          <img src="assets/img7.jpg" alt="imagen gimansio" />
+          <img src="assets/img8.jpg" alt="imagen gimansio" />
+          <img src="assets/img9.jpg" alt="imagen gimansio" />
+        </div>
+      </section>
+      <section class="contacto" id="section-contacto">
+        <form action="">
+          <label for="nombre">Nombre: </label>
+          <input type="text" id="nombre" name="nombre" />
+          <label for="correo">Email: </label>
+          <input type="email" id="correo" name="correo" />
+          <label for="telefono">Telefono: </label>
+          <input type="number" id="telefono" name="telefono" />
+          <label for="comentarios">Comentarios: </label>
+          <textarea name="comentarios" id="comentarios"></textarea>
+          <label for="nivel">Nivel</label>
+          <select name="nivel" id="nivel">
+            <option value="principiante">Principiante</option>
+            <option value="intermedio">Intermedio</option>
+            <option value="avanzado">Avanzado</option>
+          </select>
+          <fieldset>
+            <input type="radio" id="turno" name="turno" value="mañana" />
+            <label for="mañana">Turno mañana</label>
+            <input type="radio" id="turno" name="turno" value="tarde" />
+            <label for="tarde">Turno tarde</label>
+          </fieldset>
+          <button type="submit">Enviar</button>
+          <button type="reset">Limpiar</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <img src="assets/logo_negro.png" alt="logo complex" />
+    </footer>
+    <img src="assets/logo-whatsapp.png" alt="icono-whatsapp" />
+  </body>
+</html>
