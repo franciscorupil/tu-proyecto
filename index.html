@@ -15,7 +15,7 @@
   <body>
     <header>
       <nav>
-        <img src="assets/iso_rojo.png" alt="logo complex" />
+        <img src="assets/iso_rojo.png" alt="logo complex" class="icono-complex"/>
         <ul class="nav-bar">
           <li><a href="#section-inicio">Inicio</a></li>
           <li><a href="#section-tarjetas">Profesores</a></li>
@@ -27,12 +27,13 @@
     <main>
       <section class="inicio" id="section-inicio">
         <h1>Gimnasio Complex</h1>
-        <img src="assets/img1.jpg" alt="gimnasio" />
-        <button>Inscribite ahora!</button>
+        <img src="assets/img1.jpg" alt="gimnasio" class="imagen-inicio" />
+        <button class="boton-inicio">Inscribite ahora!</button>
       </section>
       <section class="tarjetas" id="section-tarjetas">
         <article>
           <h3>Profesor Francisco</h3>
+          <img src="assets/img10.jpg" alt="profesor Francisco">
           <p>
             Soy profesor de Educación Física y ofrezco entrenamientos
             personalizados adaptados a los objetivos y necesidades de cada
@@ -40,10 +41,11 @@
             desarrollar fuerza y resistencia, y alcanzar tu mejor versión
             mediante un acompañamiento profesional y constante.
           </p>
-          <button>Ver horarios</button>
+          <button class="boton-tarjetas">Ver horarios</button>
         </article>
         <article>
           <h3>Profesor Federico</h3>
+          <img src="assets/img11.jpg" alt="profesor Federico">
           <p>
             Soy profesor de Educación Física y me especializo en brindar planes
             de entrenamiento personalizados, teniendo en cuenta el nivel físico
@@ -51,11 +53,10 @@
             mejorar el rendimiento y acompañar cada progreso a través de una
             planificación individualizada.
           </p>
-          <button>Ver horarios</button>
+          <button class="boton-tarjetas">Ver horarios</button>
         </article>
       </section>
       <section class="galeria" id="section-galeria">
-        <div class="imagenes">
           <img src="assets/img2.jpg" alt="imagen gimansio" />
           <img src="assets/img3.jpg" alt="imagen gimansio" />
           <img src="assets/img4.jpg" alt="imagen gimansio" />
@@ -64,7 +65,6 @@
           <img src="assets/img7.jpg" alt="imagen gimansio" />
           <img src="assets/img8.jpg" alt="imagen gimansio" />
           <img src="assets/img9.jpg" alt="imagen gimansio" />
-        </div>
       </section>
       <section class="contacto" id="section-contacto">
         <form action="">
@@ -83,10 +83,11 @@
             <option value="avanzado">Avanzado</option>
           </select>
           <fieldset>
-            <input type="radio" id="turno" name="turno" value="mañana" />
+            <legend>Elige el turno</legend>
             <label for="mañana">Turno mañana</label>
-            <input type="radio" id="turno" name="turno" value="tarde" />
+            <input type="radio" id="turno" name="turno" value="mañana" />
             <label for="tarde">Turno tarde</label>
+            <input type="radio" id="turno" name="turno" value="tarde" />
           </fieldset>
           <button type="submit">Enviar</button>
           <button type="reset">Limpiar</button>
@@ -96,6 +97,6 @@
     <footer>
       <img src="assets/logo_negro.png" alt="logo complex" />
     </footer>
-    <img src="assets/logo-whatsapp.png" alt="icono-whatsapp" />
+    <img src="assets/logo-whatsapp.png" alt="icono-whatsapp" class="whatsapp"/>
   </body>
 </html>

@@ -6,4 +6,182 @@
 
 body {
   font-family: "DM Sans", sans-serif;
+  background-color: black;
+  overflow-x: hidden;
+}
+
+header {
+  background-color: grey;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+}
+
+.nav-bar {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+li {
+  list-style: none;
+  padding: 5px;
+}
+
+a {
+  color: rgb(211, 1, 1);
+  text-decoration: none;
+}
+
+.icono-complex {
+  width: 50px;
+  height: 50px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+.inicio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.imagen-inicio {
+  width: 80vw;
+  height: 400px;
+}
+
+.boton-inicio {
+  background-color: grey;
+  padding: 10px;
+  font-size: 20px;
+  cursor: pointer;
+  font-weight: 700;
+  border-radius: 5px;
+}
+
+h1 {
+  color: rgb(211, 1, 1);
+}
+
+.tarjetas {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.tarjetas img {
+  width: 40vw;
+  height: 40vh;
+}
+
+h3 {
+  color: grey;
+}
+
+p {
+  color: grey;
+}
+
+.boton-tarjetas {
+  background-color: grey;
+  padding: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+  border-radius: 5px;
+}
+
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.galeria img {
+  width: 40vw;
+  height: 40vh;
+  border-radius: 10px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: grey;
+}
+
+form input {
+  width: 300px;
+}
+
+form textarea {
+  width: 300px;
+  height: 100px;
+}
+
+form select {
+  width: 300px;
+}
+
+form button {
+  width: 150px;
+  background-color: grey;
+  padding: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+  border-radius: 5px;
+}
+
+fieldset {
+  border: none;
+}
+
+legend {
+  padding-bottom: 10px;
+}
+
+footer {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+footer img {
+  width: 60vw;
+}
+
+.whatsapp {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  right: 25px;
+  bottom: 25px;
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
 }
